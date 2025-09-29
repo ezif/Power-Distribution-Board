@@ -1,7 +1,8 @@
 # Power Distribution Board
 This project contains the hardware files for the Power Distribution Board which will handle power monitoring and distribution of the ZR26 electric vehicle.
 
-<img width="912" height="944" alt="image" src="https://github.com/user-attachments/assets/a1386f3f-2724-4332-b236-26c1bcf73304" />
+<img width="1168" height="1196" alt="image" src="https://github.com/user-attachments/assets/cc714410-5b1f-4768-b122-0ba2dd01a13b" />
+
 
 
 ## Features
