@@ -5,8 +5,8 @@ This project contains the hardware files for the Power Distribution Board which 
 
 
 ## Features
--STM32f405 microcontroller
--12x Individually controllable and monitored power switches utilizing the TPS1H100BQPWPRQ1
--1x CAN 2.0A interface
--Switching for smaller controls circuitry required per FSAE rules
--Current sensing for whole low voltage bus and individual channels
+- STM32f405 microcontroller
+- 12x Individually controllable and monitored power switches utilizing the TPS1H100BQPWPRQ1
+- 1x CAN 2.0A interface
+- Switching for smaller controls circuitry required per FSAE rules
+- Current sensing for whole low voltage bus and individual channels
